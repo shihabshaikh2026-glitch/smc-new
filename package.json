@@ -1,0 +1,24 @@
+{
+  "name": "xauusd-finage-phase-1",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "test": "rm -rf /tmp/xauusd-trading-app-tests && tsc --target ES2022 --module NodeNext --moduleResolution NodeNext --rewriteRelativeImportExtensions --outDir /tmp/xauusd-trading-app-tests src/**/*.test.ts && node --test /tmp/xauusd-trading-app-tests/*.test.js"
+  },
+  "dependencies": {
+    "lightweight-charts": "^5.0.9",
+    "next": "^16.0.10",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.2",
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3"
+  }
+}
